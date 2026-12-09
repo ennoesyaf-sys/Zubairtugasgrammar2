@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LKPD Unit 3 – Little Detective</title>
+<meta name="claude:search" content="Slide interaktif bahasa Inggris Unit 3 tentang present continuous (I am doing), bertema anak laki-laki detektif cilik. Satu soal per slide dengan petunjuk, kunci jawaban setelah menjawab, skor akumulasi, dan tombol kirim hasil ke WhatsApp. Tampilan hijau-teal gelap dengan huruf besar untuk HP.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark;--bg1:#071d22;--bg2:#12363d;--card:#173c45;--card2:#1f4d58;--text:#f6f3e8;--muted:#bcd3d6;--accent:#ffc857;--accent2:#7fe0d0;--good:#8df0a8;--line:#3f8591;--ink:#2a2000}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Nunito','Segoe UI',Verdana,Arial,sans-serif;font-size:18px;line-height:1.55;color:var(--text);background:var(--bg1);background-image:radial-gradient(circle at 1px 1px,rgba(255,255,255,.10) 1.5px,transparent 0),linear-gradient(180deg,var(--bg1),var(--bg2));background-size:28px 28px,100% 100%}
+.wrap{max-width:640px;margin:0 auto;padding:14px 14px 40px}
+.hero{font-size:60px;text-align:center;line-height:1.1;margin-top:10px}
+h1{font-size:27px;margin:6px 0 2px;color:var(--accent);text-align:center}
+.sub{color:var(--muted);text-align:center;margin:0 0 14px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:16px;margin:14px 0}
+label{font-weight:800;color:var(--accent2);display:block;margin-bottom:6px}
+input{font:inherit;width:100%;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--card2);color:var(--text);font-weight:700}
+.how{color:var(--muted);font-size:17px;margin:12px 0}
+button,.btn{font:inherit;font-weight:800;font-size:18px;width:100%;min-height:54px;border:0;border-radius:16px;background:var(--accent);color:var(--ink);cursor:pointer;margin-top:10px;display:flex;align-items:center;justify-content:center;text-decoration:none;text-align:center}
+.bar{display:flex;justify-content:space-between;gap:8px;font-weight:800;font-size:16px;color:var(--muted)}
+.sc{color:var(--accent)}
+.prog{height:10px;border-radius:99px;background:var(--card2);margin:8px 0 4px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.cnt{color:var(--accent2);font-weight:800;font-size:16px}
+.cue{background:var(--card2);border-left:6px solid var(--accent);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:17px}
+.cue b{color:var(--accent)}
+.q{font-size:22px;font-weight:800;margin:12px 0}
+.opt{background:var(--card2);color:var(--text);border:2px solid var(--line);font-size:19px;justify-content:flex-start;text-align:left;padding:10px 16px;margin-top:10px}
+.opt.ok{background:#1f7a4d;border-color:#8df0a8;color:#fff}
+.opt.no{background:#8a2c3a;border-color:#ff9aa8;color:#fff}
+.opt:disabled{cursor:default;opacity:1}
+.key{background:var(--card2);border-radius:12px;padding:10px 14px;margin-top:12px}
+.key b{color:var(--good)}
+.big{font-size:54px;font-weight:800;color:var(--accent);text-align:center;line-height:1.1}
+.lst{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:10px 0}
+.lst span{text-align:center;border-radius:10px;padding:6px 0;font-weight:800;font-size:16px}
+.lst .g{background:#1f7a4d}.lst .r{background:#8a2c3a}
+.wa{background:#25d366;color:#05381b}
+.box{background:var(--card2);border-radius:14px;padding:12px 14px;margin:10px 0}
+.box b{color:var(--accent)}
+.home{width:auto;min-height:38px;font-size:15px;margin:0;padding:4px 12px;background:var(--card2);color:var(--text);border:2px solid var(--line);border-radius:12px}
+.home2{background:var(--card2);color:var(--text);border:2px solid var(--line)}
+</style>
+</head>
+<body><div class="wrap"><div id="app"></div></div>
+<script>
+(function(){
+var D={"title": "LKPD Unit 3 – Little Detective", "sub": "Unit 3 · I am doing (present continuous)", "emoji": "🕵️‍♂️🔍", "intro": "Jawab 20 soal. Baca <b>petunjuk</b> dulu, lalu pilih satu jawaban. Jawaban tidak bisa diubah. Kunci jawaban muncul setelah kamu menjawab.", "name": "Abdurrahman Zubair Syafrudin", "qs": [{"c": "he → is; write → writing (buang e).", "q": "Rafi ___ a note in his notebook. (write)", "a": "is writing", "w": ["is write", "are writing", "is writeing"]}, {"c": "He → is + look + ing.", "q": "He ___ at the footprints. (look)", "a": "is looking", "w": ["is look", "are looking", "am looking"]}, {"c": "Aunt Mira = satu orang → is.", "q": "Aunt Mira ___ tea in the kitchen. (drink)", "a": "is drinking", "w": ["are drinking", "is drinks", "am drinking"]}, {"c": "The cat = satu → is.", "q": "The cat ___ for a mouse. (wait)", "a": "is waiting", "w": ["are waiting", "is wait", "am waiting"]}, {"c": "The twins = banyak → are.", "q": "The twins ___ a detective book. (read)", "a": "are reading", "w": ["is reading", "are read", "am reading"]}, {"c": "I → am.", "q": "I ___ to a strange sound. (listen)", "a": "am listening", "w": ["is listening", "are listening", "am listen"]}, {"c": "I → am; think + ing.", "q": "Please be quiet. I ___ . (think)", "a": "am thinking", "w": ["is thinking", "am think", "are thinking"]}, {"c": "She → is; study + ing (y tetap).", "q": "“Where’s Dina?” “She ___ in the library.” (study)", "a": "is studying", "w": ["is studing", "are studying", "is study"]}, {"c": "come → coming (buang e).", "q": "Look! Somebody ___ . (come)", "a": "is coming", "w": ["is comeing", "is comming", "are coming"]}, {"c": "sit → sitting (gandakan t); detectives = are.", "q": "The detectives ___ in the car. (sit)", "a": "are sitting", "w": ["are siting", "is sitting", "are sit"]}, {"c": "We → are; write → writing.", "q": "We ___ a report now. (write)", "a": "are writing", "w": ["are writeing", "is writing", "are writting"]}, {"c": "run → running (gandakan n).", "q": "The cat ___ under the table. (run)", "a": "is running", "w": ["is runing", "is runs", "are running"]}, {"c": "✔ = sedang dilakukan → kalimat positif.", "q": "Rafi ✔ read a book", "a": "Rafi is reading a book.", "w": ["Rafi isn’t reading a book.", "Rafi are reading a book.", "Rafi reading a book."]}, {"c": "✘ = tidak sedang dilakukan → isn’t + verb-ing.", "q": "Rafi ✘ watch TV", "a": "Rafi isn’t watching TV.", "w": ["Rafi is watching TV.", "Rafi aren’t watching TV.", "Rafi isn’t watch TV."]}, {"c": "✔ → positif; wear → wearing.", "q": "Rafi ✔ wear a hat", "a": "Rafi is wearing a hat.", "w": ["Rafi isn’t wearing a hat.", "Rafi is wear a hat.", "Rafi are wearing a hat."]}, {"c": "✘ → negatif; drink → drinking.", "q": "Rafi ✘ drink coffee", "a": "Rafi isn’t drinking coffee.", "w": ["Rafi is drinking coffee.", "Rafi isn’t drinks coffee.", "Rafi aren’t drinking coffee."]}, {"c": "I → am (I’m); solve → solving (buang e).", "q": "(I / solve / a mystery)", "a": "I’m solving a mystery.", "w": ["I’m solveing a mystery.", "I is solving a mystery.", "I solving a mystery."]}, {"c": "We → aren’t (are not); sleep + ing.", "q": "(we / not / sleep)", "a": "We aren’t sleeping.", "w": ["We isn’t sleeping.", "We aren’t sleep.", "We not sleeping."]}, {"c": "It → isn’t; rain + ing.", "q": "(it / not / rain)", "a": "It isn’t raining.", "w": ["It aren’t raining.", "It isn’t rain.", "It not raining."]}, {"c": "Rafi → is; make → making (buang e).", "q": "(Rafi / make / a list)", "a": "Rafi is making a list.", "w": ["Rafi is makeing a list.", "Rafi are making a list.", "Rafi is make a list."]}]};
+var N=D.qs.length,PTS=100/N,WA='6281291042989';
+var st={i:-1,right:0,res:[],name:D.name,locked:false};
+var app=document.getElementById('app');
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+D.qs.forEach(function(q){q.opts=shuffle([q.a].concat(q.w))});
+function score(){return Math.round(st.right*PTS)}
+function home(){st.i=-1;st.right=0;st.res=[];st.locked=false;D.qs.forEach(function(q){q.opts=shuffle([q.a].concat(q.w))});intro()}
+function brief(){
+  app.innerHTML='<div class="hero">📘</div><h1>Ingat Dulu!</h1><p class="sub">Unit 3 · I am doing (present continuous)</p><div class="card">'+
+  '<div class="box"><b>Rumus:</b> am / is / are + <b>verb-ing</b><br>I <b>am</b> work<b>ing</b>. · She <b>is</b> read<b>ing</b>. · They <b>are</b> wait<b>ing</b>.</div>'+
+  '<div class="box"><b>Artinya:</b> sesuatu sedang terjadi <b>sekarang</b>.<br>Please be quiet. I’m working. <i>(= sekarang)</i></div>'+
+  '<div class="box"><b>Negatif:</b> am/is/are + <b>not</b><br>She <b>isn’t</b> eating. · We <b>aren’t</b> sleeping. · I’m <b>not</b> watching TV.</div>'+
+  '<div class="box"><b>Ejaan -ing:</b><br>come → com<b>ing</b> · write → writ<b>ing</b> · make → mak<b>ing</b> (hilangkan e)<br>run → run<b>ning</b> · sit → sit<b>ting</b> (gandakan huruf akhir)</div>'+
+  '<button id="st" type="button">Siap, Mulai Soal ▶</button></div>';
+  window.scrollTo(0,0);
+  document.getElementById('st').onclick=function(){st.i=0;question()};
+}
+function intro(){
+  app.innerHTML='<div class="hero">'+D.emoji+'</div><h1>'+D.title+'</h1><p class="sub">'+D.sub+'</p>'+
+  '<div class="card"><label for="nm">Nama</label><input id="nm" type="text" value="'+esc(st.name)+'" autocomplete="name">'+
+  '<p class="how">'+D.intro+'</p><button id="go" type="button">Mulai Misi ▶</button></div>';
+  document.getElementById('go').onclick=function(){var v=document.getElementById('nm').value.trim();if(v)st.name=v;brief()};
+}
+function question(){
+  var q=D.qs[st.i];st.locked=false;
+  var h='<div class="bar"><span>👤 '+esc(st.name)+'</span><span class="sc">⭐ Skor: <span id="s">'+score()+'</span></span></div>'+
+  '<div class="prog"><i style="width:'+(st.i/N*100)+'%"></i></div><div class="cnt" style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span>Soal '+(st.i+1)+' / '+N+'</span><button id="hm" class="home" type="button">🏠 Menu Awal</button></div>'+
+  '<div class="card"><div class="cue"><b>💡 Petunjuk:</b> '+esc(q.c)+'</div><div class="q">'+esc(q.q)+'</div>';
+  q.opts.forEach(function(o,k){h+='<button class="opt" type="button" data-k="'+k+'">'+esc(o)+'</button>'});
+  h+='<div id="fb"></div></div>';
+  app.innerHTML=h;window.scrollTo(0,0);
+  var hm=document.getElementById('hm'),sure=false;
+  hm.onclick=function(){if(!sure){sure=true;hm.textContent='Yakin? Skor diulang';return}home()};
+  var bs=app.querySelectorAll('.opt');
+  for(var k=0;k<bs.length;k++){bs[k].onclick=(function(b){return function(){choose(b)}})(bs[k])}
+}
+function choose(b){
+  if(st.locked)return;st.locked=true;
+  var q=D.qs[st.i],pick=q.opts[+b.getAttribute('data-k')],ok=pick===q.a;
+  if(ok)st.right++;
+  st.res.push({ok:ok,pick:pick,key:q.a});
+  var bs=app.querySelectorAll('.opt');
+  for(var k=0;k<bs.length;k++){bs[k].disabled=true;if(q.opts[k]===q.a)bs[k].classList.add('ok')}
+  if(!ok)b.classList.add('no');
+  document.getElementById('s').textContent=score();
+  var last=st.i===N-1;
+  document.getElementById('fb').innerHTML='<div class="key">'+(ok?'✅ <b>Benar!</b> +'+PTS+' poin':'❌ <b>Belum tepat.</b>')+
+  '<br>🔑 Kunci jawaban: <b>'+esc(q.a)+'</b><br><span style="color:var(--muted)">'+esc(q.c)+'</span></div>'+
+  '<button id="nx" type="button">'+(last?'Lihat Hasil 🏁':'Lanjut ▶')+'</button>';
+  document.getElementById('nx').onclick=function(){if(last)result();else{st.i++;question()}};
+  document.getElementById('nx').scrollIntoView({block:'nearest'});
+}
+function result(){
+  var sc=score(),wrong=[];
+  st.res.forEach(function(r,k){if(!r.ok)wrong.push(k+1)});
+  var msg='Hasil '+D.title+'\nNama: '+st.name+'\nSkor: '+sc+'/100\nBenar: '+st.right+' dari '+N+
+    '\nNomor salah: '+(wrong.length?wrong.join(', '):'tidak ada');
+  var url='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+  var g='';st.res.forEach(function(r,k){g+='<span class="'+(r.ok?'g':'r')+'">'+(k+1)+(r.ok?' ✓':' ✗')+'</span>'});
+  app.innerHTML='<div class="hero">🏁</div><h1>Misi Selesai!</h1><p class="sub">'+esc(st.name)+'</p>'+
+  '<div class="card"><div class="big">'+sc+'<span style="font-size:24px"> / 100</span></div>'+
+  '<p style="text-align:center;margin:6px 0">Benar <b>'+st.right+'</b> dari '+N+' soal</p><div class="lst">'+g+'</div>'+
+  '<p class="how">Tekan tombol hijau. WhatsApp akan terbuka dengan hasil siap kirim ke 081291042989, lalu tekan Kirim di WhatsApp.</p>'+
+  '<a class="btn wa" href="'+url+'" target="_blank" rel="noopener">📲 Kirim Hasil ke WhatsApp</a><button id="hm" class="home2" type="button">🏠 Menu Awal</button></div>';document.getElementById('hm').onclick=home;
+  window.scrollTo(0,0);
+}
+intro();
+})();
+</script>
+</body></html>
